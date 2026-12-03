@@ -1,0 +1,68 @@
+/* www/styles.css */
+
+/* Scenario description in exercise sidebar */
+.scenario-description {
+  background-color: #f1f5f9;
+  border-left: 4px solid #2171b5;
+  padding: 12px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.scenario-description p {
+  margin-bottom: 0;
+  line-height: 1.5;
+}
+
+/* Cards */
+.card {
+  margin-bottom: 16px;
+}
+
+/* National Standards */
+.standard-card {
+  margin-bottom: 12px;
+}
+
+.standard-card .card-header {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.standard-card h4 {
+  margin-bottom: 0;
+}
+
+/* Background text */
+.tab-content {
+  padding-top: 20px;
+}
+
+.tab-content h2 {
+  margin-bottom: 15px;
+}
+
+.tab-content h5 {
+  margin-top: 18px;
+  font-weight: 600;
+}
+
+/* Gag Grouper photograph */
+
+.gag-photo {
+  width: 100%;
+  max-height: 600px;
+  object-fit: contain;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+.photo-caption {
+  text-align: center;
+  font-style: italic;
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
